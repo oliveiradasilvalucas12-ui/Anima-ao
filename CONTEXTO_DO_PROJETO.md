@@ -153,7 +153,7 @@ As etapas podem ser ajustadas conforme a necessidade. Não avançar assumindo de
 
 **Fase:** preparação do primeiro teaser.
 
-**Próxima tarefa:** definir a ideia central e escrever o roteiro do teaser.
+**Próxima tarefa:** definir a ideia central e escrever o roteiro do teaser
 
 **Ainda precisa ser definido:** ferramenta de IA para as imagens (e como manter os personagens consistentes entre cenas), duração exata do teaser, plataforma e formato (vertical ou horizontal), premissa, personagens, cenário, atmosfera, conflito, cenas, trilha sonora e identidade visual.
 
