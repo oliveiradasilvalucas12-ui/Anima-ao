@@ -1,55 +1,120 @@
-# Roteiro #1 — Teaser
+# Roteiro #1 — Teaser (30 segundos, vertical 9:16)
 
-## Objetivo
-Apresentar o protagonista, Davi, e introduzir o mundo do novo jogo de realidade virtual.
+**Jogo:** Claudieitor pro pocket show
+**Mundo:** medieval, mundo aberto, dentro de um jogo VR super realista (inspiração: Sword Art Online)
+**Protagonista:** Davi, 17 anos, mora com os pais, viciado em jogos, fã de jogos retrô
+**Narração:** um narrador explica o mundo e apresenta o Davi (sem diálogo dos personagens)
+**Final:** Davi recebe a classe secreta **Sucateiro**, a que ninguém escolheria
 
-**Duração prevista:** 30 segundos  
-**Formato:** vertical (9:16)  
-**Estilo:** cartoon 2D simples / LitRPG  
-**Formato narrativo:** narrador apresenta o mundo e Davi.
+---
 
-## Premissa
-A maior empresa de jogos do mundo lança um novo jogo de realidade virtual extremamente realista. Pessoas do mundo inteiro começam a jogar, incluindo Davi.
+## Regras visuais (valem para todas as cenas)
 
-## Protagonista
-- **Nome:** Davi
-- **Idade:** 17 anos
-- **Mora:** com os pais
-- **Perfil:** viciado em jogos; já zerou muitos jogos e gosta especialmente de jogos antigos (retrô), que são considerados ultrapassados para a época.
-- **Visual de referência:** baseado no personagem da imagem enviada pelo criador, mas usando **bermuda e moletom verde**. A imagem serve como referência visual do personagem.
+- **Proporção:** 9:16 (1080x1920). Texto e rosto no terço central. Nada importante nos 15% de baixo e nos 10% de cima.
+- **Mundo e personagem:** cartoon 2D plano, contorno limpo, cores sólidas, sombra mínima.
+- **Interface do jogo:** janelas azul neon, simplificadas (fundo escuro liso, contorno brilhante, sem rachaduras nem textura). **Feitas no CapCut ou Canva, nunca geradas por IA**, para o texto ficar certo.
+- **Davi tem um único visual**, no mundo real e dentro do jogo: moletom verde e bermuda. Rosto, cabelo, cor de pele e proporção não mudam em nenhuma cena. A imagem de referência (roupa marrom de capuz) serve só como referência de estilo de desenho e de rosto.
 
-## Jogo
-- **Nome:** Claudieitor pro pocket show
-- **Mundo:** medieval e de mundo aberto.
-- **Ambientação visual:** vilas, campos e florestas.
-- **Experiência:** realidade virtual extremamente realista.
+### Bloco de estilo (cole no início de todo prompt)
 
-## Interface do jogo — referência visual
-A interface deve seguir a referência enviada pelo criador:
-- Moldura externa escura com bordas luminosas em azul/ciano.
-- Painel central escuro, com aparência de vidro/transparência.
-- Estética futurista de HUD, com linhas e detalhes tecnológicos azuis.
-- Janela de notificação centralizada, com ícones de informação/aviso e botão de confirmação verde.
-- Não foi definido que todos os menus terão exatamente esse mesmo conteúdo; a imagem é uma referência visual para a identidade da interface.
+```
+flat 2D vector cartoon style, clean outlines, solid colors, minimal shading, vertical 9:16 composition
+```
 
-## Sequência visual inicial
-1. A câmera mostra o quarto bagunçado de Davi. Ele está no centro do ambiente e coloca o óculos de realidade virtual.
-2. A interface do jogo aparece, começando por uma janela de nome de usuário e senha.
-3. A apresentação do jogo começa: a câmera percorre vilas, campos e florestas do mundo medieval. O nome **Claudieitor pro pocket show** aparece na apresentação.
-4. Surge a janela de seleção de classe, com uma lista de classes, ícones e uma opção para avançar. A aparência da interface deve seguir a referência visual acima.
+### Bloco do personagem (cole em todo prompt em que o Davi aparece, junto com a imagem de referência)
 
-## Direção de arte — quarto de Davi
-- Quarto bagunçado.
-- Cama de solteiro.
-- Duas ou três latas de Monster.
-- Um PC grande.
+```
+Davi, a 17-year-old boy, same face and proportions as the reference image, thick dark eyebrows, short dark hair
+```
 
-## Áudio e narração
-Um narrador explica o mundo do jogo e apresenta Davi. O texto exato da narração ainda será escrito.
+Ajuste o cabelo se quiser outro. O importante é não mudar entre cenas.
 
-## Pendências
-- Definir quais classes aparecem na seleção e qual Davi escolhe.
-- Escrever a narração.
-- Distribuir as cenas nos 30 segundos e definir o encerramento.
-- Escolher a ferramenta de geração de imagens e planejar consistência visual.
-- Definir trilha sonora e efeitos.
+---
+
+## Cena a cena
+
+### Cena 1 — 0 a 4s — O mundo entra no jogo
+- **Imagem:** 3 imagens rápidas (cerca de 1,3s cada) de pessoas diferentes colocando o óculos VR: cozinha, escritório, sala de aula.
+- **Narração:** "Hoje a maior empresa de jogos do mundo lançou seu jogo mais ambicioso. E o mundo inteiro entrou."
+- **Direção de voz:** calma e firme, quase misteriosa. Sem pressa, mas sem arrastar.
+- **Som:** óculos ligando, ritmo crescente.
+- **Prompt (trocar o local nas 3 imagens):**
+```
+[bloco de estilo], a person putting on a VR headset in a [kitchen / office / classroom], side view, excited expression, simple background
+```
+
+### Cena 2 — 4 a 10s — Davi
+- **Imagem:** quarto bagunçado visto de cima em ângulo. Cama de solteiro, 2 ou 3 latas de energético na mesa, PC gigante com luzes. Davi no centro colocando o óculos.
+- **Narração:** "Entre eles, Davi. Dezessete anos, viciado em jogos e apaixonado pelos clássicos."
+- **Direção de voz:** continua calma. Um pouco mais próxima e íntima ao dizer "Davi".
+- **Som:** música baixa de fundo.
+- **Prompt:**
+```
+[bloco de estilo], messy teenager bedroom seen from slightly above, single bed, 3 energy drink cans on a desk, huge gaming PC tower with glowing lights, [bloco do personagem] in the center wearing a green hoodie and shorts, putting on a VR headset
+```
+
+### Cena 3 — 10 a 13s — Login
+- **Imagem:** janela de login azul neon sobre fundo escuro.
+- **Texto na tela:** `LOGIN`, `USUÁRIO: Davi`, `SENHA: ••••••`
+- **Narração:** nenhuma.
+- **Som:** teclado, "ding" de confirmação.
+- **Produção:** montada no CapCut/Canva. Não precisa de prompt de IA.
+
+### Cena 4 — 13 a 21s — O mundo
+- **Imagem:** uma única imagem alta do mundo, com movimento vertical (pan ou zoom de cima para baixo) no CapCut. Vila embaixo, campos no meio, floresta e montanhas em cima, castelo ao longe.
+- **Narração:** "Um mundo medieval, aberto, sem fronteiras, onde cada escolha muda tudo."
+- **Texto na tela:** **CLAUDIEITOR PRO POCKET SHOW** (título feito no CapCut).
+- **Direção de voz:** aqui a voz **anima**. Mais energia, ritmo mais rápido, tom de quem está mostrando algo incrível. Sobe junto com a música.
+- **Som:** música sobe.
+- **Prompt:**
+```
+[bloco de estilo], tall vertical medieval open world landscape, small village at the bottom, green fields in the middle, forest and mountains above, castle in the distance, bright sunny sky
+```
+
+### Cena 5 — 21 a 27s — Escolha de classe
+- **Imagem:** Davi no topo (moletom verde, ainda sem classe). Abaixo, a janela azul neon com as classes: Guerreiro, Arqueiro, Mago, Ladino, Sucateiro, Clérigo, Paladino. O cursor passa por cada uma e hesita no Sucateiro.
+- **Narração:** "Mas antes de explorar, é preciso escolher quem você vai ser."
+- **Direção de voz:** volta a ficar calma e mais baixa, como quem prepara o final. A música diminui.
+- **Som:** "blip" de menu a cada classe.
+- **Prompt (Davi):**
+```
+[bloco de estilo], [bloco do personagem] standing neutral pose inside a plain light blue gradient background, wearing a green hoodie and shorts, full body, centered, space below for a menu
+```
+
+### Cena 6 — 27 a 30s — Final
+- **Imagem:** a janela muda para uma notificação azul neon, com o ícone do Sucateiro (engrenagem e chave inglesa). Corte seco para o Davi, com o mesmo visual de sempre, sorrindo e segurando uma chave inglesa **[a chave é opcional: é a única forma visual de mostrar a classe nova]**.
+- **Texto na tela:**
+  `NOTIFICAÇÃO`
+  `Classe secreta desbloqueada: Sucateiro`
+- **Narração:** nenhuma.
+- **Som:** silêncio, depois o som da notificação.
+- **Prompt (Davi com a chave inglesa):**
+```
+[bloco de estilo], [bloco do personagem] wearing a green hoodie and shorts, holding a wrench, confident smile, centered, plain light blue background
+```
+
+---
+
+## Especificação das janelas (feitas no CapCut/Canva)
+
+- **Fundo:** azul muito escuro, sem textura (algo próximo de #0A1A33).
+- **Contorno e brilho:** azul neon (algo próximo de #2EA8FF), com leve glow.
+- **Texto:** branco, fonte tecnológica e legível em tela pequena.
+- **Destaque do item selecionado:** contorno amarelo ou dourado, como na referência da lista de classes.
+- **Mudar** a cor de destaque, a fonte e o formato dos botões em relação ao sistema do Solo Leveling para não ficar igual.
+- **Salvar uma janela-modelo** e reaproveitar nas 3 telas.
+
+## Decisões ainda em aberto
+
+- [x] Voz: sintética masculina. Tom: calmo nas cenas 1, 2 e 5, animado na cena 4.
+- [ ] Escolher qual ferramenta/voz sintética usar e testar a cena 4 em separado
+- [ ] Ferramenta de IA para as imagens (e como segurar o Davi igual em todas)
+- [ ] Música e efeitos sonoros
+
+## Ordem de produção sugerida
+
+1. Ficha do Davi (frente, lado, costas, com o moletom verde e a bermuda).
+2. Cena 2 (quarto) e cena 4 (mundo).
+3. Davi da cena 5 e da cena 6 (com a chave inglesa, se você mantiver).
+4. Janelas no CapCut e legendas.
+5. Narração e som por último, com o vídeo já montado.
