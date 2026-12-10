@@ -5,7 +5,7 @@ Apresentar o protagonista, Davi, e introduzir o mundo do novo jogo de realidade 
 
 **Duração prevista:** 30 segundos  
 **Formato:** vertical (9:16)  
-**Estilo:** anime / LitRPG  
+**Estilo:** cartoon 2D simples / LitRPG  
 **Formato narrativo:** narrador apresenta o mundo e Davi.
 
 ## Premissa
@@ -16,7 +16,7 @@ A maior empresa de jogos do mundo lança um novo jogo de realidade virtual extre
 - **Idade:** 17 anos
 - **Mora:** com os pais
 - **Perfil:** viciado em jogos; já zerou muitos jogos e gosta especialmente de jogos antigos (retrô), que são considerados ultrapassados para a época.
-- **Visual de referência:** baseado no personagem da imagem enviada pelo criador, mas usando **bermuda e moletom verde**. A imagem serve como referência visual; não tratar os elementos da interface exibidos nela como decisões confirmadas sem aprovação.
+- **Visual de referência:** baseado no personagem da imagem enviada pelo criador, mas usando **bermuda e moletom verde**. A imagem serve como referência visual do personagem.
 
 ## Jogo
 - **Nome:** Claudieitor pro pocket show
@@ -24,11 +24,19 @@ A maior empresa de jogos do mundo lança um novo jogo de realidade virtual extre
 - **Ambientação visual:** vilas, campos e florestas.
 - **Experiência:** realidade virtual extremamente realista.
 
+## Interface do jogo — referência visual
+A interface deve seguir a referência enviada pelo criador:
+- Moldura externa escura com bordas luminosas em azul/ciano.
+- Painel central escuro, com aparência de vidro/transparência.
+- Estética futurista de HUD, com linhas e detalhes tecnológicos azuis.
+- Janela de notificação centralizada, com ícones de informação/aviso e botão de confirmação verde.
+- Não foi definido que todos os menus terão exatamente esse mesmo conteúdo; a imagem é uma referência visual para a identidade da interface.
+
 ## Sequência visual inicial
 1. A câmera mostra o quarto bagunçado de Davi. Ele está no centro do ambiente e coloca o óculos de realidade virtual.
 2. A interface do jogo aparece, começando por uma janela de nome de usuário e senha.
 3. A apresentação do jogo começa: a câmera percorre vilas, campos e florestas do mundo medieval. O nome **Claudieitor pro pocket show** aparece na apresentação.
-4. Surge a janela de seleção de classe, com uma lista de classes, ícones e uma opção para avançar.
+4. Surge a janela de seleção de classe, com uma lista de classes, ícones e uma opção para avançar. A aparência da interface deve seguir a referência visual acima.
 
 ## Direção de arte — quarto de Davi
 - Quarto bagunçado.
