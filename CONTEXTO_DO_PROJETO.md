@@ -2,36 +2,37 @@
 
 ## 1. Objetivo
 
-Criar uma animação de estilo **LitRPG** (narrada, com painéis de jogo), inspirada no perfil Crônicas Animadas (@Studioakisaskc), e usar o projeto para **aprender edição de vídeo e aprender a usar IA** durante o processo. A ideia é desenvolver o projeto por etapas, entendendo as decisões criativas e técnicas em vez de apenas receber tudo pronto.
+Criar uma animação de estilo **anime**, com narrativa estilo **LitRPG** (narração + painéis de jogo), inspirada no perfil Crônicas Animadas (@Studioakisaskc). O projeto também servirá para aprender edição de vídeo e uso de IA durante o processo, desenvolvendo cada etapa em conjunto e entendendo as decisões criativas e técnicas.
 
-Estrutura planejada: primeiro um **teaser de poucos segundos**; depois **episódios de alguns minutos cada**.
+Plano: produzir primeiro um **teaser de 30 segundos** e, posteriormente, episódios de alguns minutos.
 
 ## 2. Escopo da primeira etapa
 
-- Produzir o roteiro de um primeiro teaser.
-- A duração do teaser é de **poucos segundos** (valor exato ainda a definir). Os episódios futuros terão alguns minutos cada.
-- A prioridade imediata é concluir o roteiro do teaser na sessão de trabalho de hoje.
-- Depois do roteiro, avançar para planejamento visual, materiais e edição.
-
-**Importante:** ainda não existe uma história, universo, personagem ou enredo definido para este teaser. Não presumir nem inventar uma premissa sem conversar com o criador.
+- Produzir o roteiro e, depois, o teaser de 30 segundos.
+- Apresentar o protagonista Davi e o mundo do jogo.
+- Avançar depois para planejamento visual, storyboard, materiais e edição.
+- Não inventar decisões criativas ainda não aprovadas pelo criador.
 
 ## 3. Direção já definida
 
-- **Estilo visual:** anime, com narrativa estilo LitRPG (narração + painéis de jogo).
-- **Formato:** teaser curto (poucos segundos) e, depois, episódios de alguns minutos.
-- **Objetivo de aprendizagem:** aprender edição e aprender a usar IA enquanto o projeto é produzido.
-- **Ferramenta de edição escolhida:** CapCut (o criador usou pouco até agora).
+- **Estilo visual:** anime.
+- **Estilo narrativo:** LitRPG, com narrador e painéis/interfaces de jogo.
+- **Duração do teaser:** 30 segundos.
+- **Protagonista:** Davi, 17 anos, mora com os pais, é muito ligado a jogos, já zerou muitos títulos e gosta de jogos retrô.
+- **Premissa:** a maior empresa de jogos do mundo lança um novo jogo de realidade virtual extremamente realista, que atrai jogadores do mundo inteiro; Davi também começa a jogar.
+- **Nome do jogo:** Claudieitor pro pocket show.
+- **Mundo do jogo:** medieval e de mundo aberto, com vilas, campos e florestas.
+- **Narração:** um narrador explica o mundo e apresenta Davi. O texto exato ainda está pendente.
+- **Ferramenta de edição:** CapCut (o criador usou pouco até agora).
 - **Origem das imagens:** geradas com IA, complementadas com referências (Pinterest etc.).
 - **Restrição:** evitar o Picsart, porque gasta créditos.
-
-Essas são as decisões confirmadas até agora. Outros detalhes criativos permanecem em aberto.
 
 ## 4. Ferramentas e responsabilidades
 
 ### ChatGPT (Kiro)
-- Ajudar a organizar as etapas do projeto.
+- Organizar as etapas do projeto.
 - Desenvolver o roteiro em conjunto com o criador.
-- Ajudar a transformar o roteiro em cenas e storyboard.
+- Transformar o roteiro em cenas e storyboard.
 - Explicar conceitos de edição e sugerir técnicas aplicáveis no CapCut.
 - Revisar materiais e apontar problemas de clareza, ritmo ou continuidade.
 
@@ -48,16 +49,15 @@ Essas são as decisões confirmadas até agora. Outros detalhes criativos perman
 - Montar e editar o teaser.
 - Trabalhar cortes, ritmo, transições, efeitos, textos e áudio.
 
-## 5. Fluxo de trabalho sugerido
+## 5. Fluxo de trabalho
 
-1. Definir a ideia central do teaser com o criador.
-2. Escrever e revisar o roteiro.
-3. Dividir o roteiro em cenas e planos.
-4. Criar um storyboard ou guia visual.
-5. Definir e reunir imagens, vídeos, músicas e efeitos sonoros, respeitando direitos de uso.
-6. Montar a primeira versão no CapCut.
-7. Revisar ritmo, áudio, legibilidade e continuidade.
-8. Exportar a versão final e registrar o que foi aprendido.
+1. Fechar o roteiro do teaser.
+2. Dividir o roteiro em cenas e planos, com duração de cada trecho.
+3. Criar storyboard ou guia visual.
+4. Definir e reunir imagens, vídeos, músicas e efeitos sonoros, respeitando direitos de uso.
+5. Montar a primeira versão no CapCut.
+6. Revisar ritmo, áudio, legibilidade e continuidade.
+7. Exportar a versão final e registrar o que foi aprendido.
 
 As etapas podem ser ajustadas conforme a necessidade. Não avançar assumindo decisões criativas que ainda não foram tomadas.
 
@@ -72,12 +72,12 @@ As etapas podem ser ajustadas conforme a necessidade. Não avançar assumindo de
 
 ## 7. Estado atual
 
-**Fase:** preparação do primeiro teaser.
+**Fase:** desenvolvimento do roteiro do primeiro teaser.
 
-**Próxima tarefa:** definir a ideia central e escrever o roteiro do teaser
+**Já definido:** duração de 30 segundos, protagonista Davi, premissa do lançamento do jogo, nome Claudieitor pro pocket show, mundo medieval de mundo aberto e narração apresentando o mundo e Davi.
 
-**Ainda precisa ser definido:** ferramenta de IA para as imagens (e como manter os personagens consistentes entre cenas), duração exata do teaser, plataforma e formato (vertical ou horizontal), premissa, personagens, cenário, atmosfera, conflito, cenas, trilha sonora e identidade visual.
+**Próximas tarefas:** escrever a narração; definir aparência de Davi e classes exibidas; distribuir cenas e tempos; decidir encerramento e formato de tela; planejar imagens e áudio.
 
 ---
 
-*Este documento é o ponto de partida do projeto. Atualize-o quando decisões importantes forem tomadas.*
+*Atualize este documento quando decisões importantes forem tomadas.*
