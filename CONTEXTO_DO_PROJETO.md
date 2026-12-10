@@ -2,7 +2,7 @@
 
 ## 1. Objetivo
 
-Criar uma animação de estilo **anime**, com narrativa estilo **LitRPG** (narração + painéis de jogo), inspirada no perfil Crônicas Animadas (@Studioakisaskc). O projeto também servirá para aprender edição de vídeo e uso de IA durante o processo, desenvolvendo cada etapa em conjunto e entendendo as decisões criativas e técnicas.
+Criar uma animação de estilo **cartoon 2D simples**, com narrativa estilo **LitRPG** (narração + painéis de jogo), inspirada no perfil Crônicas Animadas (@Studioakisaskc). O projeto também servirá para aprender edição de vídeo e uso de IA durante o processo, desenvolvendo cada etapa em conjunto e entendendo as decisões criativas e técnicas.
 
 Plano: produzir primeiro um **teaser de 30 segundos** e, posteriormente, episódios de alguns minutos.
 
