@@ -10,15 +10,18 @@ Plano: produzir primeiro um **teaser de 30 segundos** e, posteriormente, episód
 
 - Produzir o roteiro e, depois, o teaser de 30 segundos.
 - Apresentar o protagonista Davi e o mundo do jogo.
+- O teaser será produzido em formato **vertical (9:16)**.
 - Avançar depois para planejamento visual, storyboard, materiais e edição.
 - Não inventar decisões criativas ainda não aprovadas pelo criador.
 
 ## 3. Direção já definida
 
-- **Estilo visual:** anime.
+- **Estilo visual:** cartoon 2D simples (conforme atualização mais recente do arquivo).
 - **Estilo narrativo:** LitRPG, com narrador e painéis/interfaces de jogo.
 - **Duração do teaser:** 30 segundos.
+- **Formato:** vertical (9:16).
 - **Protagonista:** Davi, 17 anos, mora com os pais, é muito ligado a jogos, já zerou muitos títulos e gosta de jogos retrô.
+- **Visual de Davi:** baseado no personagem da imagem de referência enviada pelo criador; manter o formato/estilo geral do personagem, mas trocar a roupa por **bermuda e moletom verde**.
 - **Premissa:** a maior empresa de jogos do mundo lança um novo jogo de realidade virtual extremamente realista, que atrai jogadores do mundo inteiro; Davi também começa a jogar.
 - **Nome do jogo:** Claudieitor pro pocket show.
 - **Mundo do jogo:** medieval e de mundo aberto, com vilas, campos e florestas.
@@ -74,9 +77,9 @@ As etapas podem ser ajustadas conforme a necessidade. Não avançar assumindo de
 
 **Fase:** desenvolvimento do roteiro do primeiro teaser.
 
-**Já definido:** duração de 30 segundos, protagonista Davi, premissa do lançamento do jogo, nome Claudieitor pro pocket show, mundo medieval de mundo aberto e narração apresentando o mundo e Davi.
+**Já definido:** duração de 30 segundos, formato vertical (9:16), protagonista Davi e seu visual de referência (bermuda e moletom verde), premissa do lançamento do jogo, nome Claudieitor pro pocket show, mundo medieval de mundo aberto e narração apresentando o mundo e Davi.
 
-**Próximas tarefas:** escrever a narração; definir aparência de Davi e classes exibidas; distribuir cenas e tempos; decidir encerramento e formato de tela; planejar imagens e áudio.
+**Próximas tarefas:** definir classes e qual Davi escolhe; escrever a narração; distribuir cenas e tempos; decidir encerramento; planejar imagens e áudio.
 
 ---
 
